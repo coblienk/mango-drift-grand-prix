@@ -1,6 +1,6 @@
-// MANGO DRIFT GRAND PRIX — fruit karts, tracks, items (all original).
+// MANGO DRIFT GRAND PRIX — 8 fruit karts, 6 tracks, 4 items, 7 AI rivals, 3 laps (all original).
 export const KARTS = [
-  { id:'mango', name:'MANGO', driver:'Mia Mango', color:'#ffb300', dark:'#e65100', skin:'#ffe082', speed:8, grip:7, boost:9, blurb:'Drift queen of the orchard' },
+  { id:'mango', name:'MANGO', driver:'Mia Mango', color:'#ffb300', dark:'#e65100', skin:'#ffe082', speed:8, grip:7, boost:9, blurb:'Drift queen of the orchard' }, // starter kart, best drift boost
   { id:'pine', name:'PINEAPPLE', driver:'Paco Pine', color:'#ffd54f', dark:'#2e7d32', skin:'#fff9c4', speed:9, grip:6, boost:7, blurb:'Spiky top speed, loose tail' },
   { id:'melon', name:'WATERMELON', driver:'Wanda Melon', color:'#ef5350', dark:'#1b5e20', skin:'#ffcdd2', speed:7, grip:9, boost:7, blurb:'Heavy, planted, unshakeable' },
   { id:'orange', name:'ORANGE', driver:'Ollie Orange', color:'#fb8c00', dark:'#bf360c', skin:'#ffe0b2', speed:8, grip:8, boost:8, blurb:'The all-round citrus ace' },
