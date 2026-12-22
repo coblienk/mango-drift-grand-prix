@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>MANGO DRIFT GRAND PRIX — 6 Tracks, 8 Fruit Karts, Drift Boosts &amp; Item Boxes</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #1b3a24; font-family: "Trebuchet MS", Verdana, sans-serif; color: #fff;
+         min-height: 100vh; display: flex; flex-direction: column; align-items: center; }
+  header { width: 100%; max-width: 1280px; padding: 10px 14px 6px; display: flex;
+           justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  h1 { font-size: clamp(18px, 3.4vw, 30px); letter-spacing: .5px; }
+  h1 .gold { color: #ffd54f; }
+  .sub { font-size: clamp(12px, 2vw, 15px); color: #c8e6c9; font-weight: 700; }
+  #wrap { width: 100%; max-width: 1280px; padding: 0 8px; }
+  canvas { width: 100%; height: auto; display: block; border-radius: 14px;
+           border: 3px solid rgba(255,255,255,.65); box-shadow: 0 14px 44px rgba(0,0,0,.45);
+           touch-action: none; background: #43c465; }
+  #touchbar { display: none; width: 100%; max-width: 1280px; padding: 10px 8px 16px;
+              justify-content: space-between; gap: 10px; }
+  body.touch #touchbar { display: flex; }
+  .tgroup { display: flex; gap: 10px; }
+  .tbtn { width: 72px; height: 72px; border-radius: 50%; border: 3px solid rgba(255,255,255,.8);
+          background: rgba(230,81,0,.9); color: #fff; font-size: 15px; font-weight: 900;
+          touch-action: none; user-select: none; -webkit-user-select: none; }
+  .tbtn:active { background: #ffb300; color: #4e2600; }
+  footer { padding: 4px 14px 18px; font-size: 13px; color: #a5d6a7; text-align: center; font-weight: 700; }
+  @media (max-width: 640px) {
+    header { padding: 8px 10px 4px; }
+    .tbtn { width: 64px; height: 64px; font-size: 13px; }
+    #touchbar { display: flex; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>🥭 MANGO DRIFT <span class="gold">GRAND PRIX</span> 🏁</h1>
+  <div class="sub">6 tracks · 8 fruit karts · drift boosts · item boxes · 3 laps</div>
+</header>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<div id="touchbar">
+  <div class="tgroup">
+    <button class="tbtn" data-touch="left">◀ LEFT</button>
+    <button class="tbtn" data-touch="right">RIGHT ▶</button>
+  </div>
+  <div class="tgroup">
+    <button class="tbtn" data-touch="item">🎁 ITEM</button>
+    <button class="tbtn" data-touch="drift">💨 DRIFT</button>
+    <button class="tbtn" data-touch="gas">▲ GAS</button>
+  </div>
+</div>
+<footer>Arrows / WASD drive · SPACE drift for boost · E use item · M mute · tap a kart, tap a track, finish 1st of 8!</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
